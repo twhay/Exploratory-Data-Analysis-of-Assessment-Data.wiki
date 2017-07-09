@@ -1,0 +1,1 @@
+This page gives an overview of how to work with the Combined Data File that is downloadable from Northwest Evaluation Agency (NWEA) for their Measures of Academic Progress (MAP) assessment.
