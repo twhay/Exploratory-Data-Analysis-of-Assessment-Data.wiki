@@ -1,0 +1,1 @@
+Welcome to the Exploratory-Data-Analysis-of-Assessment-Data wiki! The point of this wiki is to give a demonstration of how to use R to reveal insights on data files from K-12 Assessments based on the data files that schools receive from state education agencies or assessment vendors.
