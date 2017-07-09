@@ -1,0 +1,1 @@
+This pages explains how to work with the data file you receive from the ACT
