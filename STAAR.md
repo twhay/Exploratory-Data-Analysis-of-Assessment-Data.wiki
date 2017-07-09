@@ -1,0 +1,1 @@
+This page will walk you through how to work with the State of Texas Assessments of Academic Readiness Data file and explain some insight you can derive via the file.
